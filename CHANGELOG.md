@@ -26,6 +26,22 @@ and this project adheres to [Semantic Versioning (site link)](http://semver.org/
 ### Security
 - To invite users to upgrade in case of vulnerabilities.
 
+## [0.1.4] - 2026-11-05
+### Added
+- brf-id-link-adjust class instead of adding every id. (This is to prevent our text from showing up underneath our menu)
+- pop-up card to the interactive map on the events page. The card gets placed at the bottom of the screen on mobile
+- date and place to title of the home page to help with SEO
+- sitemap.xml to help improve SEO
+- robots.txt to help improve SEO
+
+### Changed
+- moved github page out of a subfolder for a cleaner url
+- moved to-do list from home page to readme.md
+- updated opengraph links and readme.md live site link to reflect changing the website url
+
+### Fixed
+- z-index issues. Starting from the top of the stack; Menu > Card > To-Top > Footer > Base
+
 ## [0.1.3] - 2026-10-29
 ### Added
 - interactive map of events (prototype) to events page

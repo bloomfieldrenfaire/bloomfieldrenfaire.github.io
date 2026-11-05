@@ -8,11 +8,11 @@
     <!-- Open Graph tags (controls how a page looks shared on social media) -->
     <meta property="og:title" content="Bloomfield Ren Faire - Events">
     <meta property="og:description" content="The Bloomfield Ren Faire will have events at the public library as well as a big day event on the courthouse square.">
-    <meta property="og:image" content="https://bloomfieldrenfaire.github.io/BRF-Website/images/og/og-events.webp">
+    <meta property="og:image" content="https://bloomfieldrenfaire.github.io/images/og/og-events.webp">
     <meta property="og:image:alt" content="Bloomfield Ren Faire open graph image for the events page">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:url" content="https://bloomfieldrenfaire.github.io/BRF-Website/events.html">
+    <meta property="og:url" content="https://bloomfieldrenfaire.github.io/events.html">
     <meta property="og:type" content="website">
     <!-- W3 CSS -->
     <link rel="stylesheet" href="css/w3.css">
@@ -48,17 +48,17 @@
             <img class="w3-image w3-container" src="images/events/Events-Banner.webp" alt="Events Banner">
         </section>
         <section>
-            <h2 class="w3-text-center w3-round brf-color-secondary w3-text-white brf-font-magik" id="big-day">Big Day Events</h2>
+            <h2 class="w3-text-center w3-round brf-color-secondary w3-text-white brf-font-magik brf-id-link-adjust" id="big-day">Big Day Events</h2>
             <p>info about day. Schedule of events here. Image of courthouse with placement of event/booth locations.</p>
             <p>BRF 2027 Big Day Saturday July 24, 2027, Rain Day will be Saturday July 31, 2027 <mark>(NEED TIMES)</mark></p>
-            <div class="w3-responsive w3-flex brf-flex-center" id="big-day-google-map">
+            <div class="w3-responsive w3-flex brf-flex-center brf-id-link-adjust" id="big-day-google-map">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2920.155839654862!2d-92.41719132409526!3d40.751480421387676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87e6288cb4449f9f%3A0x44ef7c279871c9c1!2sDavis%20County%20Courthouse!5e1!3m2!1sen!2sus!4v1786635020622!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" id="big-day-google-map"></iframe>
             </div>
 
-            <h3 class="w3-text-center w3-round w3-wide w3-black w3-text-white">Interactive Events Map</h3>
+            <!-- <h3 class="w3-text-center w3-round w3-wide w3-black w3-text-white">Interactive Events Map</h3>
             <div id="info" aria-live="polite">
                 <p class="brf-hint">Tap or click a spot on the map below to see what is there.</p>
-            </div>
+            </div> -->
             <div class="brf-map-wrap">
                 <svg class="brf-faire-map" viewBox="0 0 980 980" role="img" aria-label="Courthouse square map" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:1.5;">
                     <g id="Courthouse-Map" transform="matrix(0.384314,0,0,0.29697,0,0)">
@@ -120,7 +120,6 @@
                                 </g>
                             </g>
                             <a href="events.html#benches-3" class="brf-zone" id="benches-3" data-name="Benches 3" data-info="Placeholder: describe benches 3 here.">
-                            <title>Benches 3</title>
                                 <g id="Benches03" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Chair-bg" transform="matrix(0.308818,0,0,0.308818,166.172792,-56.935433)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(13,121,242);"/>
@@ -136,7 +135,6 @@
                                 </g>
                             </a>
                             <a href="events.html#benches-2" class="brf-zone" id="benches-2" data-name="Benches 2" data-info="Placeholder: describe benches 2 here.">
-                            <title>Benches 2</title>
                                 <g id="Benches02" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Chair-bg1" serif:id="Chair-bg" transform="matrix(0.308818,0,0,0.308818,-62.536963,52.674429)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(13,121,242);"/>
@@ -152,7 +150,6 @@
                                 </g>
                             </a>
                             <a href="events.html#benches-1" class="brf-zone" id="benches-1" data-name="Benches 1" data-info="Placeholder: describe benches 1 here.">
-                            <title>Benches 1</title>
                                 <g id="Benches01" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Chair-bg2" serif:id="Chair-bg" transform="matrix(0.308818,0,0,0.308818,-0.85176,479.213377)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(13,121,242);"/>
@@ -167,8 +164,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#knightings" class="brf-zone" id="knightings" data-name="Knightings" data-info="Placeholder: describe knightings here.">
-                            <title>Knightings</title>
+                            <a href="events.html#knighting" class="brf-zone" id="knightings" data-time="Sat 10:00 AM to 5:00 PM" data-name="Knightings" data-info="Placeholder: describe knightings here.">
                                 <g id="Knightings" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Crown-bg" transform="matrix(0.308818,0,0,0.308818,423.495153,298.265764)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(147,13,242);"/>
@@ -183,8 +179,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-9" class="brf-zone" id="vendor-9" data-name="Vendor 9" data-info="Placeholder: describe vendor 9 here.">
-                            <title>Vendor 9</title>
+                            <a href="events.html#vendor-9" class="brf-zone" id="vendor-9" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 9" data-info="Placeholder: describe vendor 9 here.">
                                 <g id="Vendor09" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,-85.8919,344.320845)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -199,8 +194,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-8" class="brf-zone" id="vendor-8" data-name="Vendor 8" data-info="Placeholder: describe vendor 8 here.">
-                            <title>Vendor 8</title>
+                            <a href="events.html#vendor-8" class="brf-zone" id="vendor-8" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 8" data-info="Placeholder: describe vendor 8 here.">
                                 <g id="Vendor08" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg1" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,-115.785491,413.123556)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -215,8 +209,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-7" class="brf-zone" id="vendor-7" data-name="Vendor 7" data-info="Placeholder: describe vendor 7 here.">
-                            <title>Vendor 7</title>
+                            <a href="events.html#vendor-7" class="brf-zone" id="vendor-7" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 7" data-info="Placeholder: describe vendor 7 here.">
                                 <g id="Vendor07" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg2" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,121.465236,501.855328)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -231,8 +224,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-6" class="brf-zone" id="vendor-6" data-name="Vendor 6" data-info="Placeholder: describe vendor 6 here.">
-                            <title>Vendor 6</title>
+                            <a href="events.html#vendor-6" class="brf-zone" id="vendor-6" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 6" data-info="Placeholder: describe vendor 6 here.">
                                 <g id="Vendor06" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg3" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,173.171502,536.434186)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -247,8 +239,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-5" class="brf-zone" id="vendor-5" data-name="Vendor 5" data-info="Placeholder: describe vendor 5 here.">
-                            <title>Vendor 5</title>
+                            <a href="events.html#vendor-5" class="brf-zone" id="vendor-5" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 5" data-info="Placeholder: describe vendor 5 here.">
                                 <g id="Vendor05" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg4" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,215.71867,596.320541)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -263,8 +254,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-4" class="brf-zone" id="vendor-4" data-name="Vendor 4" data-info="Placeholder: describe vendor 4 here.">
-                            <title>Vendor 4</title>
+                            <a href="events.html#vendor-4" class="brf-zone" id="vendor-4" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 4" data-info="Placeholder: describe vendor 4 here.">
                                 <g id="Vendor04" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg5" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,210.671509,672.20135)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -279,8 +269,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-3" class="brf-zone" id="vendor-3" data-name="Vendor 3" data-info="Placeholder: describe vendor 3 here.">
-                            <title>Vendor 3</title>
+                            <a href="events.html#vendor-3" class="brf-zone" id="vendor-3" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 3" data-info="Placeholder: describe vendor 3 here.">
                                 <g id="Vendor03" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg6" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,337.136615,529.164978)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -295,8 +284,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-2" class="brf-zone" id="vendor-2" data-name="Vendor 2" data-info="Placeholder: describe vendor 2 here.">
-                            <title>Vendor 2</title>
+                            <a href="events.html#vendor-2" class="brf-zone" id="vendor-2" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 2" data-info="Placeholder: describe vendor 2 here.">
                                 <g id="Vendor02" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg7" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,299.67186,593.085812)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -311,8 +299,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#vendor-1" class="brf-zone" id="vendor-1" data-name="Vendor 1" data-info="Placeholder: describe vendor 1 here.">
-                            <title>Vendor 1</title>
+                            <a href="events.html#vendor-1" class="brf-zone" id="vendor-1" data-time="Sat 10:00 AM to 5:00 PM" data-name="Vendor 1" data-info="Placeholder: describe vendor 1 here.">
                                 <g id="Vendor01" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Shop-bg8" serif:id="Shop-bg" transform="matrix(0.308818,0,0,0.308818,294.183765,668.405338)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(255,245,0);"/>
@@ -327,8 +314,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#money-desk" class="brf-zone" id="money-desk" data-name="Money Desk" data-info="Placeholder: exchange cash for item tickets here.">
-                            <title>Money Desk</title>
+                            <a href="events.html#money-desk" class="brf-zone" id="money-desk" data-time="Sat 10:00 AM to 5:00 PM" data-name="Money Desk" data-info="Placeholder: exchange cash for item tickets here.">
                                 <g id="Money-Desk" serif:id="Money Desk" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Dollar-Sign-bg" transform="matrix(0.308818,0,0,0.308818,8.875559,353.165596)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(229,242,13);"/>
@@ -343,8 +329,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#boffer-arena" class="brf-zone" id="boffer-arena" data-name="Boffer Arena" data-info="Placeholder: foam sword battles and lessons.">
-                            <title>Boffer Arena</title>
+                            <a href="events.html#boffers" class="brf-zone" id="boffer-arena" data-time="Sat 10:00 AM to 5:00 PM" data-name="Boffer Arena" data-info="Placeholder: foam sword battles and lessons.">
                                 <g id="Boffer-Arena" serif:id="Boffer Arena" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Swords-Crossed-bg" transform="matrix(0.308818,0,0,0.308818,34.546113,33.588688)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:white;"/>
@@ -368,7 +353,6 @@
                                 </g>
                             </a>
                             <a href="events.html#restrooms" class="brf-zone" id="restroom" data-name="Restrooms" data-info="Placeholder: restroom location and accessibility notes.">
-                            <title>Restrooms</title>
                                 <g id="Restroom" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Restroom1" serif:id="Restroom" transform="matrix(0.413028,0,0,0.413028,-49.576093,-28.673534)">
                                         <g transform="matrix(1,0,0,1.130223,0,-182.70975)">
@@ -394,8 +378,7 @@
                                     </g>
                                 </g>
                             </a>
-                            <a href="events.html#performance" class="brf-zone" id="performance" data-name="Performance Center" data-info="Placeholder: stage shows and schedule.">
-                            <title>Performance Center</title>
+                            <a href="events.html#performance" class="brf-zone" id="performance" data-time="Sat 10:00 AM to 5:00 PM" data-name="Performance Center" data-info="Placeholder: stage shows and schedule.">
                                 <g id="Peformance-Center" serif:id="Peformance Center" transform="matrix(2.602041,0,0,3.367347,0,0)">
                                     <g id="Theatre-Masks-bg" transform="matrix(0.308818,0,0,0.308818,36.871123,570.457596)">
                                         <circle cx="700.224" cy="589.541" r="76.467" style="fill:rgb(217,38,38);"/>
@@ -416,12 +399,20 @@
                         </g>
                     </g>
                 </svg>
+                <div id="card" role="dialog" aria-labelledby="card-name" tabindex="-1" hidden>
+                    <button type="button" class="close" aria-label="Close">&times;</button>
+                    <h2 id="card-name"></h2>
+                    <p class="time"></p>
+                    <p class="info"></p>
+                    <a class="more" href="#"></a>
+                </div>
             </div>
+            <p class="hint">Tap or click an icon for details.</p>
 
             <div class="w3-flex">
                 <img src="images/events/Face-Painting.webp" alt="Face Painting" class="w3-image brf-center">
             </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Face Painting</h3>
+            <h3 class="w3-text-center w3-round w3-wide w3-white brf-id-link-adjust">Face Painting</h3>
             <p>EVENT DESCRIPTION Lorem, ipsum dolor sit amet consectetur adipisicing elit. Harum voluptatum, qui rerum culpa libero ex praesentium odit quia alias asperiores.</p>
             <div class="w3-flex">
                 <img src="images/events/Scavenger-Hunt.webp" alt="Scavenger Hunt" class="w3-image brf-center">
@@ -431,22 +422,17 @@
             <div class="w3-flex">
                 <img src="images/events/Boffers.webp" alt="Boffers" class="w3-image brf-center">
             </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Boffers</h3>
+            <h3 class="w3-text-center w3-round w3-wide w3-white brf-id-link-adjust" id="boffers">Boffers</h3>
             <p>EVENT DESCRIPTION Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita accusantium temporibus voluptates esse asperiores earum hic aspernatur in consequuntur dolorem?</p>
             <div class="w3-flex">
                 <img src="images/events/Masks.webp" alt="Masks" class="w3-image brf-center">
             </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Masks</h3>
+            <h3 class="w3-text-center w3-round w3-wide w3-white brf-id-link-adjust">Masks</h3>
             <p>EVENT DESCRIPTION Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam laborum aliquid aliquam nulla debitis nesciunt assumenda neque eligendi dignissimos. Architecto?</p>
-            <div class="w3-flex">
-                <img src="images/events/Shields.webp" alt="Shields" class="w3-image brf-center">
-            </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Shields</h3>
-            <p>EVENT DESCRIPTION Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate ipsa, libero quibusdam ratione blanditiis laboriosam! Neque aliquam commodi incidunt saepe.</p>
             <div class="w3-flex">
                 <img src="images/events/Event-Potions.webp" alt="Potions" class="w3-image brf-center">
             </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Potions</h3>
+            <h3 class="w3-text-center w3-round w3-wide w3-white brf-id-link-adjust">Potions</h3>
             <p>EVENT DESCRIPTION Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab sequi cupiditate quo fugit pariatur iusto dolorum doloribus consectetur voluptatem dicta!</p>
             <div class="w3-flex">
                 <img src="images/events/Event-3d-Prints.webp" alt="3d Prints" class="w3-image brf-center">
@@ -456,7 +442,7 @@
             <div class="w3-flex">
                 <img src="images/events/Knightings.webp" alt="Knightings" class="w3-image brf-center">
             </div>
-            <h3 class="w3-text-center w3-round w3-wide w3-white">Knightings</h3>
+            <h3 class="w3-text-center w3-round w3-wide w3-white brf-id-link-adjust" id="knighting">Knightings</h3>
             <p>EVENT DESCRIPTION Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique repellendus ab nobis aspernatur necessitatibus id officiis quibusdam et? Velit, consequatur.</p>
             <div class="w3-flex">
                 <img src="images/events/Costume-Contest.webp" alt="Costume Contest" class="w3-image brf-center">
