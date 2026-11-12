@@ -26,6 +26,13 @@ and this project adheres to [Semantic Versioning (site link)](http://semver.org/
 ### Security
 - To invite users to upgrade in case of vulnerabilities.
 
+## [0.1.5] - 2026-11-12
+### Added
+- gram cracker castles image to events page
+
+### Changed
+- hid the border of the call-to-action on the home page when viewing on mobile
+
 ## [0.1.4] - 2026-11-05
 ### Added
 - brf-id-link-adjust class instead of adding every id. (This is to prevent our text from showing up underneath our menu)

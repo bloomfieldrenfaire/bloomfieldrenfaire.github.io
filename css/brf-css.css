@@ -1,4 +1,4 @@
-/*! Bloomfield Ren Faire version 0.1.4 - Nov 2026 */
+/*! Bloomfield Ren Faire version 0.1.5 - Nov 2026 */
 
 /* Table of Contents
 ---------------------------
@@ -137,7 +137,7 @@ section {
     vertical-align: middle;
 }
 
-/* Id Links (We need to ajust this, otherwise some of our text may show up underneath our menu) */
+/* ID Links (We need to ajust this, otherwise some of our text may show up underneath our menu) */
 .brf-id-link-adjust {
     scroll-margin-top: 3rem; /* match the menu's height */
 }
@@ -340,6 +340,9 @@ section {
     /* Home */
     .brf-page-home h2 {
         font-size: 24px;
+    }
+    .brf-cta {
+        border: none;
     }
     /* Events */
     .brf-page-events h3 {
