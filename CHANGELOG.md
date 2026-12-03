@@ -26,6 +26,10 @@ and this project adheres to [Semantic Versioning (site link)](http://semver.org/
 ### Security
 - To invite users to upgrade in case of vulnerabilities.
 
+## [0.1.6] - 2026-12-03
+### Changed
+- interactive map on events page with a better looking version.
+
 ## [0.1.5] - 2026-11-12
 ### Added
 - gram cracker castles image to events page
